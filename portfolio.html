@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sanika Madihal · Computer Science Engineer</title>
+<meta name="description" content="Portfolio of Sanika Madihal: embedded AI, networking and full-stack systems.">
+<style>
+:root{--bg:#FFFBEA;--alt:#FFF6D6;--card:#fff;--bd:#EADFC8;--tx:#1A1A1A;--tx2:#5C4A3A;--ac:#7B4B2A;--ach:#5E3A20;--tint:#E9D8C4;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:70px}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Fraunces,"Playfair Display",Georgia,serif;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.6rem,8vw,4.6rem)}h2{font-size:clamp(1.6rem,4vw,2.3rem);max-width:760px}h3{font-size:1.2rem}
+a{color:var(--ac);text-decoration:none}a:hover{color:var(--ach)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:6px}
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
+nav div{max-width:1040px;margin:auto;padding:10px 20px;display:flex;gap:4px 18px;flex-wrap:wrap;align-items:center}
+nav b{font-family:Fraunces,Georgia,serif;margin-right:auto;font-size:1.1rem}
+nav a.l{color:var(--tx2);font-size:.9rem;background:linear-gradient(var(--ac),var(--ac)) 0 100%/0 2px no-repeat;transition:background-size .25s}
+nav a.l:hover{background-size:100% 2px;color:var(--tx)}
+main{max-width:1040px;margin:auto;padding:40px 20px 70px;animation:in .3s ease-out}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+section{margin-bottom:72px}
+.num{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);font-weight:600;display:block;margin-bottom:8px}
+.badge{display:inline-flex;gap:8px;align-items:center;font-size:.82rem;padding:4px 12px;border-radius:999px;background:var(--card);border:1px solid var(--bd);color:var(--tx2)}
+.badge:before{content:"";width:8px;height:8px;border-radius:50%;background:#5a8f4e;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.hero{padding:20px 0 8px}.hero h1{margin:16px 0 8px}
+.role{font:600 clamp(1.1rem,3vw,1.5rem) Fraunces,Georgia,serif;color:var(--ac);min-height:1.6em;transition:opacity .25s}
+.sub{color:var(--tx2);max-width:640px}
+.btn{display:inline-block;padding:10px 20px;border-radius:999px;background:var(--ac);color:var(--bg);font-weight:600;margin:4px 8px 4px 0;border:1px solid var(--ac);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px #0002;color:var(--bg)}.btn:active{transform:scale(.97)}
+.btn.o{background:transparent;color:var(--ac)}.btn.o:hover{color:var(--ach)}nav .btn{margin:0;padding:6px 16px;font-size:.88rem}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px;display:block;color:var(--tx);box-shadow:0 1px 3px #0000000d;transition:transform .2s,border-color .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--ac);box-shadow:0 8px 20px #0000001a}
+.card p{margin:.3em 0;color:var(--tx2);font-size:.95rem}
+.stat b{display:block;font:700 1.7rem Fraunces,Georgia,serif;color:var(--ac)}.stat span{font-size:.85rem;color:var(--tx2)}
+.tag{display:inline-block;padding:2px 10px;margin:3px 4px 3px 0;border-radius:999px;background:var(--tint);font-size:.8rem}
+.lbl{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ac);font-weight:600}
+.tick{overflow:hidden;border-block:1px solid var(--bd);padding:12px 0;margin:36px 0 72px;white-space:nowrap}
+.tick div{display:inline-block;animation:mq 30s linear infinite;color:var(--tx2)}.tick span{margin:0 18px}.tick span:before{content:"✦ ";color:var(--ac)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.proj{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:center}
+.proj .i{font:700 1.4rem Fraunces,Georgia,serif;color:var(--tint)}.proj .m{text-align:right}.proj .m b{display:block;font:700 1.5rem Fraunces,Georgia,serif;color:var(--ac)}
+.proj .m span{font-size:.8rem;color:var(--tx2)}.proj a.k{font-size:.9rem;margin-right:14px;font-weight:600}
+@media(max-width:620px){.proj{grid-template-columns:1fr}.proj .m{text-align:left}}
+.chips button{font:inherit;font-size:.85rem;padding:5px 14px;margin:0 6px 8px 0;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer;transition:all .2s}
+.chips button:hover,.chips button.on{background:var(--ac);color:var(--bg);border-color:var(--ac)}
+.soon{font-size:.75rem;color:var(--tx2);border:1px dashed var(--ac);border-radius:999px;padding:1px 8px}
+.ph{border:2px dashed var(--bd);border-radius:12px;padding:16px;color:var(--tx2);text-align:center;font-size:.9rem;background:var(--card)}
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0;border-block:1px solid var(--bd);margin:20px 0}
+.spec div{padding:12px 12px 12px 0}.spec dt{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ac);font-weight:600}.spec dd{margin:2px 0 0;font-size:.92rem}
+.step{counter-increment:s}.step:before{content:"0" counter(s);font:700 1.6rem Fraunces,Georgia,serif;color:var(--ac);display:block}
+.steps{counter-reset:s}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.flow span{background:var(--card);border:1px solid var(--ac);border-radius:10px;padding:8px 12px;font-size:.88rem}
+.flow i{color:var(--ac);font-style:normal;font-weight:700;animation:nudge 1.6s ease-in-out infinite}
+.flow.empty span{border-style:dashed;border-color:var(--bd);color:var(--tx2)}
+@keyframes nudge{50%{transform:translateX(4px)}}
+pre{background:#211a14;color:#f1e4d0;padding:14px;border-radius:12px;overflow-x:auto;font-size:.82rem}
+ol.s{padding-left:1.2em}ol.s li{margin-bottom:8px}
+.tl{border-left:2px solid var(--tint);padding-left:18px;margin-left:6px}.tl div{margin-bottom:16px}
+form{display:grid;gap:12px;max-width:520px}
+input,textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);transition:border-color .2s}
+input:focus,textarea:focus{border-color:var(--ac);outline:none}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .5s ease-out,transform .5s ease-out}.rv.v{opacity:1;transform:none}
+footer{border-top:1px solid var(--bd);padding:24px 20px;text-align:center;color:var(--tx2);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style></head><body>
+<nav><div><b>Sanika Madihal</b><a class="l" href="#about">About</a><a class="l" href="#work">Work</a><a class="l" href="#toolbox">Toolbox</a><a class="l" href="#process">Process</a><a class="l" href="#papers">Publications</a><a class="l" href="#certs">Certifications</a><a class="btn" href="#contact">Let’s talk</a></div></nav>
+<main id="app"></main>
+<footer>© 2026 Sanika Madihal · <a href="https://github.com/SanikaMadihal">GitHub</a> · <a href="https://linkedin.com/in/sanika-madihal">LinkedIn</a> · <a href="mailto:sanikamadihal@gmail.com">sanikamadihal@gmail.com</a> · <a href="#hero">Back to the top ↑</a></footer>
+<script>
+const GH="https://github.com/SanikaMadihal",MAIL="sanikamadihal@gmail.com";
+const W=[
+{id:"magna",type:"Industry",cat:"Minor · Magna International",title:"Hardware-Agnostic Middleware",year:"2026 – Present",tags:["C","C++","gRPC","TIDL","DLR","ONNX","TensorRT","INT8","Edge AI"],
+sum:"Owned the TI TDA4VM workstream in a 6-engineer hardware-agnostic AI middleware project: a gRPC inference pipeline with a custom C FFI shim over TI’s DLR runtime for C7x DSP offload.",
+role:"Workstream owner (TI TDA4VM), team of 6",note:"Industry collaboration with Magna International, Edge AI.",
+metrics:[["372.6 FPS","INT8 throughput"],["70.21%","Top-1 accuracy (INT8)"],["~20×","lower latency than CPU-only"],["3rd","of 5 benchmarked platforms"]],
+arch:["Client app","gRPC service (hardware-agnostic API)","Backend adapter layer","C FFI shim","TI DLR runtime","TIDL","C7x DSP"],
+steps:["Export model to ONNX","INT8 calibration and quantization","Compile with TIDL","Load through DLR runtime","Build the C FFI shim","Define gRPC proto and server","Benchmark across platforms"],
+code:"// illustrative sample\nservice Inference {\n  rpc Infer (Tensor) returns (Result);\n}"},
+{id:"wmn",type:"Project",cat:"WMN · Networking",title:"AI-Driven Self-Healing 5G Core Network",year:"2026",tags:["Open5GS","UERANSIM","Docker","Prometheus","Grafana","IsolationForest","Python"],
+sum:"Built an autonomous 5G Standalone core using Open5GS/UERANSIM, performed root cause analysis on network failures and implemented an ML-driven self-healing pipeline with IsolationForest and Prometheus/Grafana.",
+role:"Networking project",metrics:[["25 min → 8.82 s","mean time to recovery (99.4%)"],["167×","lower latency via edge offloading"],["0","cross-slice traffic leakage"],["20+","containerized network functions"]],
+arch:["UERANSIM (gNB + UE)","Open5GS core NFs (Docker, slice-isolated)","Prometheus metrics","IsolationForest detector","Recovery controller","Grafana dashboard"],
+steps:["Deploy core and RAN simulator","Define network slices","Export metrics to Prometheus","Train IsolationForest on baseline","Detect anomalies and trigger recovery","Validate slice isolation"],
+code:"# illustrative sample\nmodel = IsolationForest().fit(baseline)\nif model.predict([sample])[0] == -1:\n    recover(nf)"},
+{id:"se",type:"Project",cat:"SE · Full-Stack",title:"Sports Arena Website",year:"2025",tags:["React","PostgreSQL","Prisma","Vercel","SQL"],
+sum:"A booking platform on a PostgreSQL/Prisma data model with 5 relational entities and zero-conflict concurrent bookings enforced by database-level uniqueness constraints.",
+role:"Full-stack project",metrics:[["100+","concurrent users supported"],["5","relational entities"],["0","booking conflicts"],["30–90 days","automated penalty expiry"]],
+arch:["Browser (React)","API routes","Prisma ORM","Pooled connection","PostgreSQL"],
+steps:["Model 5 entities in Prisma","Add unique constraints on bookings","Handle bookings in transactions","Deploy on Vercel with pooled connections","Automate penalty expiry"],
+code:"// illustrative sample\n@@unique([courtId, slotStart])"},
+{id:"genai",type:"Project",cat:"GenAI · AI/ML",title:"AI-Powered Academic Literature Review Platform",year:"2026",tags:["RAG","FastAPI","Ollama","PostgreSQL","Docker"],
+sum:"A literature survey generator using RAG, semantic search and citation graphs, built on a layered architecture with FastAPI, Ollama, PostgreSQL and Docker.",
+role:"Hackathon / GenAI project",metrics:[],arch:["UI","FastAPI service layer","RAG pipeline (embeddings + semantic search)","Ollama LLM","Citation graph builder","Literature survey"],
+steps:["Ingest and embed papers","Semantic retrieval","Generate survey with Ollama","Build citation graph"],code:"# illustrative sample\n@app.post(\"/survey\")\ndef survey(q: Query): ..."},
+{id:"eis",type:"Project",cat:"EIS · Translator",title:"Translator",year:"",tags:[],sum:"",soon:1},
+{id:"capping",type:"Embedded",cat:"Exploration · Embedded Systems",title:"Capping System",year:"",tags:[],sum:"",soon:1},
+{id:"legalbert",type:"Publication",cat:"MLDL · IEEE paper",title:"Scales of Attention: A Hierarchical InLegalBERT for Judgment Prediction",year:"2026",tags:["Transformers","InLegalBERT","PyTorch"],
+sum:"A hierarchical InLegalBERT framework for legal judgment prediction that outperforms the strongest prior baseline by 3.89 percentage points.",
+role:"Author, IEEE conference paper (Scopus indexed)",metrics:[["81.67%","accuracy"],["0.9002","AUC-ROC"],["28 ms","inference latency"],["+3.89 pp","over strongest baseline"]],
+arch:["Judgment document","Chunking","InLegalBERT chunk encoder","Chunk-level attention","Document aggregation","Classifier"],steps:[],code:""},
+{id:"llama",type:"Publication",cat:"Mini project · Llama",title:"Llama Mini Project",year:"",tags:["Llama"],sum:"",soon:1}
+];
+const SK={Languages:"C++, C, Java, Python","Core Skills":"OOP, Operating Systems, DBMS, Computer Networks, DSA","Full Stack":"React, Streamlit, FastAPI, gRPC, REST APIs","AI/ML & Edge":"PyTorch, TensorRT, ONNX, TIDL, IsolationForest, Transformers, RAG, Llama",Database:"PostgreSQL, Prisma, SQL","Cloud / DevOps":"Docker, Vercel, Git, Prometheus, Grafana"};
+const tags=a=>a.map(t=>`<span class="tag">${t}</span>`).join("");
+const ph=t=>`<div class="ph">[ADD ${t}]</div>`;
+const sec=(id,n,t,b)=>`<section id="${id}" class="rv"><span class="num">${n}</span><h2>${t}</h2>${b}</section>`;
+const proj=(w,i)=>{const m=(w.metrics||[])[0];return`<div class="card proj rv"><span class="i">0${i+1}</span><div><span class="lbl">${w.cat}</span><h3>${w.title}</h3>${w.sum?`<p>${w.sum.slice(0,120)}…</p>`:`<p><span class="soon">Details coming soon</span></p>`}${tags(w.tags.slice(0,4))}<div style="margin-top:6px"><a class="k" href="#p-${w.id}">Case study →</a><a class="k" href="${GH}">Source ↗</a></div></div><div class="m">${m?`<b>${m[0]}</b><span>${m[1]}</span>`:""}</div></div>`};
+const pub=w=>`<a class="card rv" href="#p-${w.id}"><span class="lbl">${w.cat}</span><h3>${w.title}</h3><p>${w.sum?w.sum.slice(0,110)+"…":"<span class='soon'>Details coming soon</span>"}</p>${tags(w.tags)}</a>`;
+const home=()=>`<div id="hero" class="hero"><span class="badge">Open to internships and collaborations</span><h1>Sanika Madihal</h1><div class="role" id="rot" aria-label="Computer Science Engineer">Computer Science Engineer</div>
+<p class="sub">Hubballi, Karnataka. Embedded AI, networking and full-stack systems, from design to deployment. KLE Technological University, class of 2027.</p>
+<a class="btn" href="#work">See my work ↓</a><a class="btn o" href="#resume">Résumé</a><a class="btn o" href="#contact">Contact</a></div>
+<section class="grid rv" style="margin:32px 0 0">${[["~20×","lower inference latency"],["25 min → 8.82 s","5G recovery time"],["100+","concurrent users"],["3","IEEE papers, Scopus indexed"]].map(s=>`<div class="card stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("")}</section>
+<div class="tick" aria-hidden="true"><div>${[0,1].map(()=>Object.values(SK).join(", ").split(", ").map(s=>`<span>${s}</span>`).join("")).join("")}</div></div>
+${sec("about","01 — About me","Systems-minded, quick to learn and used to owning the whole stack.",`<p class="sub">Computer Science engineer at KLE Technological University with a systems foundation in C++, building real-time embedded-AI, networking, and full-stack systems from design to deployment. Owned a workstream in an AI middleware project that achieved ~20× lower latency than CPU-only inference, cut 5G network recovery from 25 min to 8.82s, and deployed a booking platform for 100+ concurrent users. Authored three IEEE conference papers, all Scopus indexed. Adaptable and quick to learn, with strong ownership and collaboration across teams.</p><h3 style="margin-top:28px">Experience and education</h3><div class="tl"><div><b>Hardware-Agnostic Middleware, Magna International</b> · 2026 – Present<br>Industry collaboration, Edge AI. Owned the TI TDA4VM workstream.</div><div><b>Bachelor of Engineering in Computer Science</b> · 2027<br>KLE Technological University, Hubballi · CGPA 8.97</div><div><b>Karnataka State Board</b> · 2023<br>Base PU College, Hubballi · 95%</div></div>`)}
+${sec("work","02 — Work","Things I built, measured and shipped.",`<div class="chips" id="chips">${["All","Project","Industry","Embedded"].map((c,i)=>`<button class="${i?"":"on"}" data-c="${c}">${c=="All"?c:c+"s"}</button>`).join("")}</div><div class="grid" style="grid-template-columns:1fr" id="wg">${W.filter(w=>w.type!="Publication").map(proj).join("")}</div>`)}
+${sec("toolbox","03 — Toolbox","Ready on day one.",`<div class="grid">${Object.entries(SK).map(([k,v])=>`<div class="card"><span class="lbl">${k}</span><div>${tags(v.split(", "))}</div></div>`).join("")}</div>`)}
+${sec("process","04 — Process","How a system gets built.",`<div class="grid steps">${[["Understand","Define the constraints and what must be measured."],["Design","Sketch the architecture before writing code."],["Implement","Build in small, testable layers."],["Measure","Benchmark and root-cause what falls short."],["Ship","Deploy it and keep it running."]].map(s=>`<div class="card step"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("")}</div>`)}
+${sec("papers","05 — Publications","Research and papers.",`<div class="grid">${W.filter(w=>w.type=="Publication").map(pub).join("")}<div class="card"><span class="lbl">IEEE paper</span><h3>Third paper</h3><p><span class="soon">Details coming soon</span></p></div></div><p class="sub" style="margin-top:14px">Three IEEE conference papers, all Scopus indexed.</p>`)}
+${sec("certs","06 — Certifications","Small wins, kept.",`<div class="grid">${[["Juniper Networks Certified Associate, JNCIA-Junos","Juniper Networks","Sep 2026"],["Deloitte Data Analytics Job Simulation","Forage","Apr 2026"]].map(c=>`<div class="card"><span class="lbl">${c[2]}</span><h3>${c[0]}</h3><p>${c[1]}</p>${ph("CREDENTIAL LINK")}</div>`).join("")}</div>`)}
+${sec("contact","07 — Say hello","Let’s build something together.",`<p class="sub">Open to internships and collaborations. <a href="mailto:${MAIL}">${MAIL}</a> · <a href="https://linkedin.com/in/sanika-madihal">LinkedIn</a> · <a href="${GH}">GitHub</a> · Hubballi, Karnataka</p><form id="f"><input id="n" placeholder="Your name" required><input id="e" type="email" placeholder="Your email" required><textarea id="m" rows="5" placeholder="The role, the project, the idea" required></textarea><button class="btn" type="submit">Send message →</button></form><div id="resume" style="margin-top:28px">${ph("RESUME PDF (link Sanika_Madihal_Resume.pdf here)")}</div>`)}`;
+function detail(w){
+if(!w)return"<h1>Not found</h1><a href='#hero'>Go home</a>";
+const i=W.indexOf(w),nx=W[(i+1)%W.length],pv=W[(i+W.length-1)%W.length],S=(t,b)=>`<section class="rv"><h2>${t}</h2>${b}</section>`;
+const arch=w.arch?`<div class="flow">${w.arch.map(a=>`<span>${a}</span>`).join("<i>→</i>")}</div>`:`<div class="flow empty"><span>[BLOCK 1]</span><i>→</i><span>[BLOCK 2]</span><i>→</i><span>[BLOCK 3]</span></div>`;
+return`<a href="#work">← All work</a><br><br><span class="lbl">${w.cat}</span><h1 style="font-size:clamp(2rem,6vw,3.2rem)">${w.title}</h1>${w.sum?`<p class="sub">${w.sum}</p>`:ph("OVERVIEW AND PROBLEM STATEMENT")}
+<dl class="spec"><div><dt>Type</dt><dd>${w.type}</dd></div><div><dt>Year</dt><dd>${w.year||"[ADD]"}</dd></div><div><dt>Role</dt><dd>${w.role||"[ADD]"}</dd></div><div><dt>Stack</dt><dd>${w.tags.length?w.tags.slice(0,4).join(", "):"[ADD]"}</dd></div></dl>${w.note?`<p class="sub">${w.note} Shared with permission, no confidential information.</p>`:""}<a class="btn" href="${GH}">GitHub ↗</a>
+<br><br>${S("Key results",w.metrics&&w.metrics.length?`<div class="grid">${w.metrics.map(m=>`<div class="card stat"><b>${m[0]}</b><span>${m[1]}</span></div>`).join("")}</div>`:ph("RESULTS"))}
+${S("Architecture",arch)}
+${S("Implementation",w.steps&&w.steps.length?`<ol class="s">${w.steps.map(s=>`<li>${s}</li>`).join("")}</ol>${w.code?`<pre>${w.code}</pre>`:""}`:ph("IMPLEMENTATION STEPS AND CODE"))}
+${S("Proof",`<div class="grid">${["REPO LINK","SCREENSHOTS","DEMO VIDEO",w.type=="Publication"?"PAPER / DOI LINK":"LIVE DEMO / LOGS"].map(ph).join("")}</div>`)}
+${S("Challenges and learnings",ph("CHALLENGES AND LEARNINGS"))}
+<p><a href="#p-${pv.id}">← ${pv.title}</a><br><a href="#p-${nx.id}">${nx.title} →</a></p>`}
+function ob(){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("v");o.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll(".rv").forEach(x=>o.observe(x))}
+let tm,pg;
+function route(){
+const h=(location.hash||"#hero").slice(1),a=document.getElementById("app"),d=h.startsWith("p-"),k=d?h:"home";
+if(k!=pg){pg=k;a.innerHTML=d?detail(W.find(w=>w.id==h.slice(2))):home();a.style.animation="none";a.offsetWidth;a.style.animation="";
+document.title=d?"Sanika Madihal · "+((W.find(w=>w.id==h.slice(2))||{}).title||"Work"):"Sanika Madihal · Computer Science Engineer";
+clearInterval(tm);const r=document.getElementById("rot");
+if(r&&!matchMedia("(prefers-reduced-motion:reduce)").matches){const R=["Computer Science Engineer","Embedded AI","Networking","Full-Stack Systems"];let x=0;tm=setInterval(()=>{r.style.opacity=0;setTimeout(()=>{r.textContent=R[x=++x%R.length];r.style.opacity=1},250)},2600)}
+const ch=document.getElementById("chips");
+if(ch)ch.onclick=e=>{const c=e.target.dataset.c;if(!c)return;ch.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b===e.target));document.getElementById("wg").innerHTML=W.filter(w=>w.type!="Publication"&&(c=="All"||w.type==c)).map(proj).join("");ob()};
+const f=document.getElementById("f");
+if(f)f.onsubmit=ev=>{ev.preventDefault();location.href=`mailto:${MAIL}?subject=${encodeURIComponent("Portfolio message from "+document.getElementById("n").value)}&body=${encodeURIComponent(document.getElementById("m").value+"\n\n"+document.getElementById("e").value)}`};
+ob()}
+const t=!d&&document.getElementById(h);t?t.scrollIntoView():window.scrollTo(0,0)}
+addEventListener("hashchange",route);route();
+</script></body></html>
