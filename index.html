@@ -7,6 +7,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@1,400;1,500;1,600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#efefeb;--alt:#FFF6D6;--card:#fff;--bd:#EADFC8;--tx:#1A1A1A;--tx2:#5C4A3A;--ac:#7B4B2A;--ach:#5E3A20;--tint:#E9D8C4;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-behavior:smooth;scroll-padding-top:70px}*{box-sizing:border-box}
@@ -30,7 +31,11 @@ section{margin-bottom:72px}
 .badge:before{content:"";width:8px;height:8px;border-radius:50%;background:#5a8f4e;animation:pulse 2s infinite}
 @keyframes pulse{50%{opacity:.35}}
 .hero{padding:8px 0 8px}.hero h1{display:inline-block;white-space:nowrap;font-family:Geist,system-ui,sans-serif;font-weight:700;font-size:9.2vw;line-height:.95;letter-spacing:-.02em;margin:10px 0 12px}
-.role{font:600 clamp(1.1rem,3vw,1.5rem) Fraunces,Georgia,serif;color:var(--ac);min-height:1.6em;transition:opacity .25s}
+.role{font:italic 500 clamp(1.1rem,3vw,1.5rem) Newsreader,Georgia,serif;color:var(--tx);min-height:1.6em}
+.role i{display:inline-block;white-space:pre;opacity:0;filter:blur(8px);animation:rin .6s ease-out forwards}
+.role.out i{animation:rout .45s ease-in forwards;animation-delay:0ms!important}
+@keyframes rin{to{opacity:1;filter:blur(0)}}
+@keyframes rout{from{opacity:1;filter:blur(0)}to{opacity:0;filter:blur(8px)}}
 .sub{color:var(--tx2);max-width:640px}
 .btn{display:inline-block;padding:10px 20px;border-radius:999px;background:var(--ac);color:var(--bg);font-weight:600;margin:4px 8px 4px 0;border:1px solid var(--ac);transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px #0002;color:var(--bg)}.btn:active{transform:scale(.97)}
@@ -153,7 +158,10 @@ const h=(location.hash||"#hero").slice(1),a=document.getElementById("app"),d=h.s
 if(k!=pg){pg=k;a.innerHTML=d?detail(W.find(w=>w.id==h.slice(2))):home();a.style.animation="none";a.offsetWidth;a.style.animation="";
 document.title=d?"Sanika Madihal · "+((W.find(w=>w.id==h.slice(2))||{}).title||"Work"):"Sanika Madihal · Computer Science Engineer";
 clearInterval(tm);const r=document.getElementById("rot");
-if(r&&!matchMedia("(prefers-reduced-motion:reduce)").matches){const R=["Computer Science Engineer","Embedded AI","Networking","Full-Stack Systems"];let x=0;tm=setInterval(()=>{r.style.opacity=0;setTimeout(()=>{r.textContent=R[x=++x%R.length];r.style.opacity=1},250)},2600)}
+if(r&&!matchMedia("(prefers-reduced-motion:reduce)").matches){const R=["Computer Science Engineer","Embedded AI","Networking","Full-Stack Systems","AI/ML Engineer"];let x=0;
+const show=t=>{r.classList.remove("out");r.innerHTML=[...t].map((c,i)=>`<i style="animation-delay:${i*45}ms">${c}</i>`).join("")};
+show(R[0]);
+tm=setInterval(()=>{r.classList.add("out");setTimeout(()=>show(R[x=++x%R.length]),500)},3200)}
 const ch=document.getElementById("chips");
 if(ch)ch.onclick=e=>{const c=e.target.dataset.c;if(!c)return;ch.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b===e.target));document.getElementById("wg").innerHTML=W.filter(w=>w.type!="Publication"&&(c=="All"||w.type==c)).map(proj).join("");ob()};
 const f=document.getElementById("f");
