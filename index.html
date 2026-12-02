@@ -67,6 +67,13 @@ input:focus,textarea:focus{border-color:var(--ac);outline:none}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .5s ease-out,transform .5s ease-out}.rv.v{opacity:1;transform:none}
 footer{border-top:1px solid var(--bd);padding:24px 20px;text-align:center;color:var(--tx2);font-size:.9rem}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+.meta{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;border-top:1px solid var(--bd);padding-top:20px;margin:6px 0 28px}
+.facts{display:flex;gap:clamp(24px,5vw,64px);flex-wrap:wrap}
+.facts b{display:block;font:700 clamp(1.8rem,4vw,2.8rem) Fraunces,Georgia,serif;color:var(--tx);line-height:1}
+.facts span{font-size:.85rem;color:var(--tx2)}
+.soc{display:flex;gap:10px;flex-wrap:wrap}
+.pill{padding:8px 18px;border:1px solid var(--bd);border-radius:999px;color:var(--tx2);font-size:.9rem;transition:transform .35s var(--spring),border-color .2s,color .2s}
+.pill:hover{border-color:var(--ac);color:var(--ac);transform:translateY(-2px)}
 </style></head><body>
 <nav><div><b>Sanika Madihal</b><a class="l" href="#about">About</a><a class="l" href="#work">Work</a><a class="l" href="#toolbox">Toolbox</a><a class="l" href="#process">Process</a><a class="l" href="#papers">Publications</a><a class="l" href="#certs">Certifications</a><a class="btn" href="#contact">Let’s talk</a></div></nav>
 <main id="app"></main>
@@ -111,7 +118,7 @@ const ph=t=>`<div class="ph">[ADD ${t}]</div>`;
 const sec=(id,n,t,b)=>`<section id="${id}" class="rv"><span class="num">${n}</span><h2>${t}</h2>${b}</section>`;
 const proj=(w,i)=>{const m=(w.metrics||[])[0];return`<div class="card proj rv"><span class="i">0${i+1}</span><div><span class="lbl">${w.cat}</span><h3>${w.title}</h3>${w.sum?`<p>${w.sum.slice(0,120)}…</p>`:`<p><span class="soon">Details coming soon</span></p>`}${tags(w.tags.slice(0,4))}<div style="margin-top:6px"><a class="k" href="#p-${w.id}">Case study →</a><a class="k" href="${GH}">Source ↗</a></div></div><div class="m">${m?`<b>${m[0]}</b><span>${m[1]}</span>`:""}</div></div>`};
 const pub=w=>`<a class="card rv" href="#p-${w.id}"><span class="lbl">${w.cat}</span><h3>${w.title}</h3><p>${w.sum?w.sum.slice(0,110)+"…":"<span class='soon'>Details coming soon</span>"}</p>${tags(w.tags)}</a>`;
-const home=()=>`<div id="hero" class="hero"><span class="badge">Open to internships and collaborations</span><h1>Sanika Madihal</h1><div class="role" id="rot" aria-label="Computer Science Engineer">Computer Science Engineer</div>
+const home=()=>`<div id="hero" class="hero"><span class="badge">Open to internships and collaborations</span><h1>Sanika Madihal</h1><div class="meta"><div class="facts"><div><b>8.97</b><span>CGPA</span></div><div><b>2</b><span>internships</span></div><div><b>2</b><span>publications</span></div><div><b>5</b><span>certifications</span></div></div><div class="soc"><a class="pill" href="https://github.com/SanikaMadihal">GitHub ↗</a><a class="pill" href="https://www.linkedin.com/in/sanika-madihal-b03315395">LinkedIn ↗</a></div></div><div class="role" id="rot" aria-label="Computer Science Engineer">Computer Science Engineer</div>
 <p class="sub">Hubballi, Karnataka. Embedded AI, networking and full-stack systems, from design to deployment. KLE Technological University, class of 2027.</p>
 <a class="btn" href="#work">See my work ↓</a><a class="btn o" href="#resume">Résumé</a><a class="btn o" href="#contact">Contact</a></div>
 <section class="grid rv" style="margin:32px 0 0">${[["~20×","lower inference latency"],["25 min → 8.82 s","5G recovery time"],["100+","concurrent users"],["3","IEEE papers, Scopus indexed"]].map(s=>`<div class="card stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("")}</section>
