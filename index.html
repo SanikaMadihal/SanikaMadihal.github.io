@@ -37,6 +37,7 @@ section{margin-bottom:72px}
 @keyframes rin{to{opacity:1;filter:blur(0)}}
 @keyframes rout{from{opacity:1;filter:blur(0)}to{opacity:0;filter:blur(8px)}}
 .sub{color:var(--tx2);max-width:640px}
+.hero .sub{font:400 1rem/1.65 "Space Grotesk",system-ui,sans-serif;color:#5c4a3a}
 .btn{display:inline-block;padding:10px 20px;border-radius:999px;background:var(--ac);color:var(--bg);font-weight:600;margin:4px 8px 4px 0;border:1px solid var(--ac);transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px #0002;color:var(--bg)}.btn:active{transform:scale(.97)}
 .btn.o{background:transparent;color:var(--ac)}.btn.o:hover{color:var(--ach)}nav .btn{margin:0;padding:6px 16px;font-size:.88rem}
@@ -128,7 +129,7 @@ const sec=(id,n,t,b)=>`<section id="${id}" class="rv"><span class="num">${n}</sp
 const proj=(w,i)=>{const m=(w.metrics||[])[0];return`<div class="card proj rv"><span class="i">0${i+1}</span><div><span class="lbl">${w.cat}</span><h3>${w.title}</h3>${w.sum?`<p>${w.sum.slice(0,120)}…</p>`:`<p><span class="soon">Details coming soon</span></p>`}${tags(w.tags.slice(0,4))}<div style="margin-top:6px"><a class="k" href="#p-${w.id}">Case study →</a><a class="k" href="${GH}">Source ↗</a></div></div><div class="m">${m?`<b>${m[0]}</b><span>${m[1]}</span>`:""}</div></div>`};
 const pub=w=>`<a class="card rv" href="#p-${w.id}"><span class="lbl">${w.cat}</span><h3>${w.title}</h3><p>${w.sum?w.sum.slice(0,110)+"…":"<span class='soon'>Details coming soon</span>"}</p>${tags(w.tags)}</a>`;
 const home=()=>`<div id="hero" class="hero"><span class="badge">Open to internships and collaborations</span><h1>Sanika Madihal</h1><div class="meta"><div class="facts"><div><b>8.97</b><span>CGPA</span></div><div><b>2</b><span>internships</span></div><div><b>2</b><span>publications</span></div><div><b>5</b><span>certifications</span></div></div><div class="soc"><a class="pill" href="https://github.com/SanikaMadihal">GitHub ↗</a><a class="pill" href="https://www.linkedin.com/in/sanika-madihal-b03315395">LinkedIn ↗</a></div></div><div class="role" id="rot" aria-label="Computer Science Engineer">Computer Science Engineer</div>
-<p class="sub">Hubballi, Karnataka. Embedded AI, networking and full-stack systems, from design to deployment. KLE Technological University, class of 2027.</p>
+<p class="sub">Final-year computer science student at KLE Technological University. I build embedded-AI, networking and full-stack systems, with two IEEE papers and a habit of turning projects into things that measurably work. Graduating in 2027 and open to internships and collaborations.</p>
 <a class="btn" href="#work">See my work ↓</a><a class="btn o" href="#resume">Résumé</a><a class="btn o" href="#contact">Contact</a></div>
 <section class="grid rv" style="margin:32px 0 0">${[["~20×","lower inference latency"],["25 min → 8.82 s","5G recovery time"],["100+","concurrent users"],["3","IEEE papers, Scopus indexed"]].map(s=>`<div class="card stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("")}</section>
 <div class="tick" aria-hidden="true"><div>${[0,1].map(()=>Object.values(SK).join(", ").split(", ").map(s=>`<span>${s}</span>`).join("")).join("")}</div></div>
