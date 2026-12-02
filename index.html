@@ -12,11 +12,11 @@ h1{font-size:clamp(2.6rem,8vw,4.6rem)}h2{font-size:clamp(1.6rem,4vw,2.3rem);max-
 a{color:var(--ac);text-decoration:none}a:hover{color:var(--ach)}
 :focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:6px}
 nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
-nav div{max-width:1040px;margin:auto;padding:10px 20px;display:flex;gap:4px 18px;flex-wrap:wrap;align-items:center}
+nav div{max-width:none;margin:0;padding:10px clamp(16px,3.4vw,52px);display:flex;gap:4px 18px;flex-wrap:wrap;align-items:center}
 nav b{font-family:Fraunces,Georgia,serif;margin-right:auto;font-size:1.1rem}
 nav a.l{color:var(--tx2);font-size:.9rem;background:linear-gradient(var(--ac),var(--ac)) 0 100%/0 2px no-repeat;transition:background-size .25s}
 nav a.l:hover{background-size:100% 2px;color:var(--tx)}
-main{max-width:1040px;margin:auto;padding:40px 20px 70px;animation:in .3s ease-out}
+main{max-width:none;margin:0;padding:40px clamp(16px,3.4vw,52px) 70px;animation:in .3s ease-out}
 @keyframes in{from{opacity:0;transform:translateY(8px)}}
 section{margin-bottom:72px}
 .num{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);font-weight:600;display:block;margin-bottom:8px}
