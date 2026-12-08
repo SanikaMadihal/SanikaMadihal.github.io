@@ -97,7 +97,7 @@ main{padding-top:10px}
 .bands{margin:20px calc(-1*clamp(16px,3.4vw,52px)) 70px}
 .tick{height:58px;overflow:hidden;white-space:nowrap;display:flex;align-items:center;color:#efefeb}
 .tick.d{background:#1A1A1A}
-.tick div{display:inline-block;animation:mq 40s linear infinite}
+.tick div{display:inline-block;flex:none;will-change:transform}
 .tick span{font:600 clamp(1.05rem,2.2vw,1.5rem) "Space Grotesk",system-ui,sans-serif;margin:0 20px}
 .tick span:before{content:"✳ ";font-weight:400}
 </style></head><body>
@@ -195,6 +195,14 @@ links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+cur))}
 addEventListener("scroll",spy,{passive:true});
 addEventListener("hashchange",()=>setTimeout(spy,60));
 function count(){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;document.querySelectorAll(".facts b").forEach(b=>{if(b.dataset.c)return;b.dataset.c=1;const t=parseFloat(b.textContent),dec=(b.textContent.split(".")[1]||"").length,t0=performance.now();b.textContent=(1).toFixed(dec);(function f(n){const p=Math.min((n-t0)/900,1),e=1-Math.pow(1-p,3);b.textContent=(1+(t-1)*e).toFixed(dec);if(p<1)requestAnimationFrame(f)})(t0)})}
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches){(function(){
+let x=0,dir=1,boost=0,lastY=scrollY,t0=performance.now();
+addEventListener("scroll",()=>{const d=scrollY-lastY;lastY=scrollY;if(d){dir=d>0?1:-1;boost=Math.min(boost+Math.abs(d)*.03,4)}},{passive:true});
+(function f(t){
+const dt=Math.min((t-t0)/1000,.05);t0=t;
+const el=document.querySelector(".tick>div");
+if(el){const half=el.scrollWidth/2;boost*=Math.pow(.05,dt);x-=dir*50*(1+boost)*dt;if(x<=-half)x+=half;if(x>0)x-=half;el.style.transform="translateX("+x+"px)"}
+requestAnimationFrame(f)})(t0)})()}
 function fit(){const h=document.querySelector(".hero h1");if(!h)return;h.style.fontSize="100px";const w=h.parentElement.clientWidth;h.style.fontSize=(100*w/h.getBoundingClientRect().width)+"px"}
 addEventListener("resize",fit);
 addEventListener("hashchange",()=>setTimeout(fit,60));
