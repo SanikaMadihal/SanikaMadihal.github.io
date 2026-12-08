@@ -168,7 +168,7 @@ if(ch)ch.onclick=e=>{const c=e.target.dataset.c;if(!c)return;ch.querySelectorAll
 const f=document.getElementById("f");
 if(f)f.onsubmit=ev=>{ev.preventDefault();location.href=`mailto:${MAIL}?subject=${encodeURIComponent("Portfolio message from "+document.getElementById("n").value)}&body=${encodeURIComponent(document.getElementById("m").value+"\n\n"+document.getElementById("e").value)}`};
 ob()}
-const t=!d&&document.getElementById(h);t?t.scrollIntoView():window.scrollTo(0,0)}
+const t=!d&&h!="hero"&&document.getElementById(h);t?t.scrollIntoView():window.scrollTo(0,0)}
 const links=[...document.querySelectorAll("nav a.l")];
 function spy(){
 let cur="";
