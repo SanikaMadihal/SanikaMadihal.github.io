@@ -48,8 +48,6 @@ section{margin-bottom:72px}
 .stat b{display:block;font:700 1.7rem Fraunces,Georgia,serif;color:var(--ac)}.stat span{font-size:.85rem;color:var(--tx2)}
 .tag{display:inline-block;padding:2px 10px;margin:3px 4px 3px 0;border-radius:999px;background:var(--tint);font-size:.8rem}
 .lbl{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ac);font-weight:600}
-.tick{overflow:hidden;border-block:1px solid var(--bd);padding:12px 0;margin:36px 0 72px;white-space:nowrap}
-.tick div{display:inline-block;animation:mq 30s linear infinite;color:var(--tx2)}.tick span{margin:0 18px}.tick span:before{content:"✦ ";color:var(--ac)}
 @keyframes mq{to{transform:translateX(-50%)}}
 .proj{display:grid;grid-template-columns:48px 1fr auto;gap:16px;align-items:center}
 .proj .i{font:700 1.4rem Fraunces,Georgia,serif;color:var(--tint)}.proj .m{text-align:right}.proj .m b{display:block;font:700 1.5rem Fraunces,Georgia,serif;color:var(--ac)}
@@ -96,6 +94,14 @@ main{padding-top:10px}
 .hero h1,.hero .role,.hero .sub{margin-top:0;margin-bottom:0}
 .hero .btn{transition:transform .45s cubic-bezier(.34,1.56,.64,1),box-shadow .2s,background .25s,color .25s}
 .hero .btn:hover,.hero .btn.o:hover{background:#7b4b2a;color:#efefeb}
+.bands{margin:20px calc(-1*clamp(16px,3.4vw,52px)) 90px}
+.tick{height:84px;overflow:hidden;white-space:nowrap;display:flex;align-items:center;color:#efefeb}
+.tick.d{background:#1A1A1A}
+.tick.b{background:#7b4b2a}
+.tick div{display:inline-block;animation:mq 28s linear infinite}
+.tick.b div{animation-direction:reverse;animation-duration:36s}
+.tick span{font:700 clamp(1.6rem,4vw,2.8rem) "Space Grotesk",system-ui,sans-serif;margin:0 26px;letter-spacing:-.01em}
+.tick span:before{content:"✳ ";font-weight:400}
 </style></head><body>
 <nav><div><b>Sanika Madihal</b><a class="l" href="#about">About</a><a class="l" href="#work">Work</a><a class="l" href="#toolbox">Toolbox</a><a class="l" href="#process">Process</a><a class="l" href="#papers">Publications</a><a class="l" href="#certs">Certifications</a><a class="btn" href="#contact">Let’s talk</a></div></nav>
 <main id="app"></main>
@@ -140,10 +146,11 @@ const ph=t=>`<div class="ph">[ADD ${t}]</div>`;
 const sec=(id,n,t,b)=>`<section id="${id}" class="rv"><span class="num">${n}</span><h2>${t}</h2>${b}</section>`;
 const proj=(w,i)=>{const m=(w.metrics||[])[0];return`<div class="card proj rv"><span class="i">0${i+1}</span><div><span class="lbl">${w.cat}</span><h3>${w.title}</h3>${w.sum?`<p>${w.sum.slice(0,120)}…</p>`:`<p><span class="soon">Details coming soon</span></p>`}${tags(w.tags.slice(0,4))}<div style="margin-top:6px"><a class="k" href="#p-${w.id}">Case study →</a><a class="k" href="${GH}">Source ↗</a></div></div><div class="m">${m?`<b>${m[0]}</b><span>${m[1]}</span>`:""}</div></div>`};
 const pub=w=>`<a class="card rv" href="#p-${w.id}"><span class="lbl">${w.cat}</span><h3>${w.title}</h3><p>${w.sum?w.sum.slice(0,110)+"…":"<span class='soon'>Details coming soon</span>"}</p>${tags(w.tags)}</a>`;
+const tk=[0,1].map(()=>Object.values(SK).join(", ").split(", ").map(s=>`<span>${s}</span>`).join("")).join("");
 const home=()=>`<div id="hero" class="hero"><span class="badge">Open to internships and collaborations</span><h1>Sanika Madihal</h1><div class="meta"><div class="facts"><div><b>8.97</b><span>CGPA</span></div><div><b>2</b><span>internships</span></div><div><b>2</b><span>publications</span></div><div><b>5</b><span>certifications</span></div></div><div class="soc"><a class="pill" href="https://github.com/SanikaMadihal">GitHub ↗</a><a class="pill" href="https://www.linkedin.com/in/sanika-madihal-b03315395">LinkedIn ↗</a></div></div><div class="role" id="rot" aria-label="Computer Science Engineer">Computer Science Engineer</div>
 <p class="sub">Final-year computer science student at KLE Technological University. I build embedded-AI, networking and full-stack systems, with two IEEE papers and a habit of turning projects into things that measurably work. Graduating in 2027 and open to internships and collaborations.</p>
 <div class="cta"><a class="btn" href="#work">See my work ↓</a><a class="btn o" href="#resume">Résumé</a></div></div>
-<div class="tick" aria-hidden="true"><div>${[0,1].map(()=>Object.values(SK).join(", ").split(", ").map(s=>`<span>${s}</span>`).join("")).join("")}</div></div>
+<div class="bands" aria-hidden="true"><div class="tick b"><div>${tk}</div></div><div class="tick d"><div>${tk}</div></div></div>
 ${sec("about","01 — About me","Systems-minded, quick to learn and used to owning the whole stack.",`<p class="sub">Computer Science engineer at KLE Technological University with a systems foundation in C++, building real-time embedded-AI, networking, and full-stack systems from design to deployment. Owned a workstream in an AI middleware project that achieved ~20× lower latency than CPU-only inference, cut 5G network recovery from 25 min to 8.82s, and deployed a booking platform for 100+ concurrent users. Authored three IEEE conference papers, all Scopus indexed. Adaptable and quick to learn, with strong ownership and collaboration across teams.</p><h3 style="margin-top:28px">Experience and education</h3><div class="tl"><div><b>Hardware-Agnostic Middleware, Magna International</b> · 2026 – Present<br>Industry collaboration, Edge AI. Owned the TI TDA4VM workstream.</div><div><b>Bachelor of Engineering in Computer Science</b> · 2027<br>KLE Technological University, Hubballi · CGPA 8.97</div><div><b>Karnataka State Board</b> · 2023<br>Base PU College, Hubballi · 95%</div></div>`)}
 ${sec("work","02 — Work","Things I built, measured and shipped.",`<div class="chips" id="chips">${["All","Project","Industry","Embedded"].map((c,i)=>`<button class="${i?"":"on"}" data-c="${c}">${c=="All"?c:c+"s"}</button>`).join("")}</div><div class="grid" style="grid-template-columns:1fr" id="wg">${W.filter(w=>w.type!="Publication").map(proj).join("")}</div>`)}
 ${sec("toolbox","03 — Toolbox","Ready on day one.",`<div class="grid">${Object.entries(SK).map(([k,v])=>`<div class="card"><span class="lbl">${k}</span><div>${tags(v.split(", "))}</div></div>`).join("")}</div>`)}
