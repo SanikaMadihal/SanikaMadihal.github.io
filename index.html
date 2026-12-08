@@ -84,12 +84,12 @@ footer{border-top:1px solid var(--bd);padding:24px 20px;text-align:center;color:
 .soc{display:flex;gap:10px;flex-wrap:wrap}
 .pill{padding:8px 16px;border-radius:999px;background:var(--card);font:500 .82rem "Space Grotesk",system-ui,sans-serif;color:#5c4a3a;transition:background .25s,color .25s}
 .pill:hover{background:#7b4b2a;color:#efefeb}
-main{padding-top:6px}
+main{padding-top:10px}
 .hero{padding:0}
-.hero h1{margin:0;line-height:.85}
-.meta{padding-top:12px;margin:0 0 4px}
-.role{min-height:1.2em;line-height:1.15;margin:0 0 4px}
-.hero .sub{max-width:1100px;margin:0 0 10px;line-height:1.5}
+.hero h1{margin:12px 0 16px;line-height:.95}
+.meta{padding-top:18px;margin:0 0 18px}
+.role{min-height:1.3em;line-height:1.2;margin:0 0 10px}
+.hero .sub{max-width:1100px;margin:0 0 20px;line-height:1.55}
 .hero .btn{margin:0 8px 0 0}
 </style></head><body>
 <nav><div><b>Sanika Madihal</b><a class="l" href="#about">About</a><a class="l" href="#work">Work</a><a class="l" href="#toolbox">Toolbox</a><a class="l" href="#process">Process</a><a class="l" href="#papers">Publications</a><a class="l" href="#certs">Certifications</a><a class="btn" href="#contact">Let’s talk</a></div></nav>
@@ -138,7 +138,6 @@ const pub=w=>`<a class="card rv" href="#p-${w.id}"><span class="lbl">${w.cat}</s
 const home=()=>`<div id="hero" class="hero"><span class="badge">Open to internships and collaborations</span><h1>Sanika Madihal</h1><div class="meta"><div class="facts"><div><b>8.97</b><span>CGPA</span></div><div><b>2</b><span>internships</span></div><div><b>2</b><span>publications</span></div><div><b>5</b><span>certifications</span></div></div><div class="soc"><a class="pill" href="https://github.com/SanikaMadihal">GitHub ↗</a><a class="pill" href="https://www.linkedin.com/in/sanika-madihal-b03315395">LinkedIn ↗</a></div></div><div class="role" id="rot" aria-label="Computer Science Engineer">Computer Science Engineer</div>
 <p class="sub">Final-year computer science student at KLE Technological University. I build embedded-AI, networking and full-stack systems, with two IEEE papers and a habit of turning projects into things that measurably work. Graduating in 2027 and open to internships and collaborations.</p>
 <a class="btn" href="#work">See my work ↓</a><a class="btn o" href="#resume">Résumé</a><a class="btn o" href="#contact">Contact</a></div>
-<section class="grid rv" style="margin:32px 0 0">${[["~20×","lower inference latency"],["25 min → 8.82 s","5G recovery time"],["100+","concurrent users"],["3","IEEE papers, Scopus indexed"]].map(s=>`<div class="card stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("")}</section>
 <div class="tick" aria-hidden="true"><div>${[0,1].map(()=>Object.values(SK).join(", ").split(", ").map(s=>`<span>${s}</span>`).join("")).join("")}</div></div>
 ${sec("about","01 — About me","Systems-minded, quick to learn and used to owning the whole stack.",`<p class="sub">Computer Science engineer at KLE Technological University with a systems foundation in C++, building real-time embedded-AI, networking, and full-stack systems from design to deployment. Owned a workstream in an AI middleware project that achieved ~20× lower latency than CPU-only inference, cut 5G network recovery from 25 min to 8.82s, and deployed a booking platform for 100+ concurrent users. Authored three IEEE conference papers, all Scopus indexed. Adaptable and quick to learn, with strong ownership and collaboration across teams.</p><h3 style="margin-top:28px">Experience and education</h3><div class="tl"><div><b>Hardware-Agnostic Middleware, Magna International</b> · 2026 – Present<br>Industry collaboration, Edge AI. Owned the TI TDA4VM workstream.</div><div><b>Bachelor of Engineering in Computer Science</b> · 2027<br>KLE Technological University, Hubballi · CGPA 8.97</div><div><b>Karnataka State Board</b> · 2023<br>Base PU College, Hubballi · 95%</div></div>`)}
 ${sec("work","02 — Work","Things I built, measured and shipped.",`<div class="chips" id="chips">${["All","Project","Industry","Embedded"].map((c,i)=>`<button class="${i?"":"on"}" data-c="${c}">${c=="All"?c:c+"s"}</button>`).join("")}</div><div class="grid" style="grid-template-columns:1fr" id="wg">${W.filter(w=>w.type!="Publication").map(proj).join("")}</div>`)}
