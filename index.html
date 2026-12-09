@@ -100,7 +100,8 @@ main{padding-top:10px}
 .tick div{display:inline-block;flex:none;will-change:transform}
 .tick span{font:600 clamp(1.05rem,2.2vw,1.5rem) "Space Grotesk",system-ui,sans-serif;margin:0 20px}
 .tick span:before{content:"✳ ";font-weight:400}
-.hero h1 span{display:inline-block;white-space:pre;opacity:0;transform:translateY(55%);animation:nin .8s cubic-bezier(.22,1,.36,1) forwards}
+.hero h1.rising{clip-path:inset(-15% -3% 0 -3%)}
+.hero h1 span{display:inline-block;white-space:pre;opacity:0;transform:translateY(105%);animation:nin .6s cubic-bezier(.22,1,.36,1) forwards}
 @keyframes nin{to{opacity:1;transform:none}}
 </style></head><body>
 <nav><div><b>Sanika Madihal</b><a class="l" href="#about">About</a><a class="l" href="#work">Work</a><a class="l" href="#toolbox">Toolbox</a><a class="l" href="#process">Process</a><a class="l" href="#papers">Publications</a><a class="l" href="#certs">Certifications</a><a class="btn" href="#contact">Let’s talk</a></div></nav>
@@ -205,7 +206,7 @@ const dt=Math.min((t-t0)/1000,.05);t0=t;
 const el=document.querySelector(".tick>div");
 if(el){const half=el.scrollWidth/2;boost*=Math.pow(.05,dt);x-=dir*50*(1+boost)*dt;if(x<=-half)x+=half;if(x>0)x-=half;el.style.transform="translateX("+x+"px)"}
 requestAnimationFrame(f)})(t0)})()}
-function nameIn(){const h=document.querySelector(".hero h1");if(!h||h.dataset.s||matchMedia("(prefers-reduced-motion:reduce)").matches)return;h.dataset.s=1;const t=h.textContent;h.setAttribute("aria-label",t);h.innerHTML=[...t].map((c,i)=>`<span aria-hidden="true" style="animation-delay:${i*70}ms">${c}</span>`).join("");fit()}
+function nameIn(){const h=document.querySelector(".hero h1");if(!h||h.dataset.s||matchMedia("(prefers-reduced-motion:reduce)").matches)return;h.dataset.s=1;const t=h.textContent;h.setAttribute("aria-label",t);h.classList.add("rising");h.innerHTML=[...t].map((c,i)=>`<span aria-hidden="true" style="animation-delay:${i*35}ms">${c}</span>`).join("");fit();h.lastElementChild.addEventListener("animationend",()=>h.classList.remove("rising"))}
 function fit(){const h=document.querySelector(".hero h1");if(!h)return;h.style.fontSize="100px";const w=h.parentElement.clientWidth;h.style.fontSize=(100*w/h.getBoundingClientRect().width)+"px"}
 addEventListener("resize",fit);
 addEventListener("hashchange",()=>setTimeout(fit,60));
