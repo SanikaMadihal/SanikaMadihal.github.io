@@ -114,9 +114,24 @@ main{padding-top:10px}
 .big{font:700 clamp(2rem,4.6vw,3.6rem)/1.08 Geist,system-ui,sans-serif;letter-spacing:-.02em;max-width:none;margin:0}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:28px 0 20px}
 .cols p{margin:0;font:400 1rem/1.8 "Space Grotesk",system-ui,sans-serif;color:#5c4a3a}
-.cols span{background:var(--tint);box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:3px 5px}
 .loc{font:400 .9rem "Space Grotesk",system-ui,sans-serif;color:#5c4a3a}
 @media(max-width:820px){.about{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.chip.c1{left:2%}.chip.c2{right:2%}.chip.c3{left:2%}}
+.about{align-items:stretch}
+.pw{aspect-ratio:auto;min-height:440px}
+.chip{transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.chip.c1{top:10%;left:-6%;transform:rotate(-6deg)}
+.chip.c5{top:5%;right:-5%;transform:rotate(5deg)}
+.chip.c2{top:27%;right:-8%;transform:rotate(-4deg)}
+.chip.c7{top:43%;left:-9%;transform:rotate(4deg)}
+.chip.c6{top:58%;right:-7%;transform:rotate(6deg);background:#7b4b2a;color:#efefeb}
+.chip.c3{bottom:27%;left:-8%;transform:rotate(-3deg)}
+.chip.c8{bottom:15%;right:-4%;transform:rotate(-5deg);background:#1A1A1A;color:#efefeb}
+.chip.c4{bottom:5%;left:8%;transform:rotate(3deg)}
+.chip.c9{bottom:2%;right:16%;transform:rotate(4deg)}
+.chip:hover{transform:rotate(0) scale(1.06)}
+.loc{display:inline-flex;align-items:center;gap:8px}
+.loc:before{content:"";width:8px;height:8px;border-radius:50%;background:#5a8f4e;animation:pulse 2s infinite}
+@media(max-width:820px){.pw{aspect-ratio:3/4;min-height:0}.chip.c1,.chip.c3,.chip.c7{left:2%}.chip.c2,.chip.c5,.chip.c6,.chip.c8{right:2%}}
 </style></head><body>
 <nav><div><b>Sanika Madihal</b><a class="l" href="#about">About</a><a class="l" href="#work">Work</a><a class="l" href="#toolbox">Toolbox</a><a class="l" href="#process">Process</a><a class="l" href="#papers">Publications</a><a class="l" href="#certs">Certifications</a><a class="btn" href="#contact">Let’s talk</a></div></nav>
 <main id="app"></main>
@@ -166,8 +181,8 @@ const home=()=>`<div id="hero" class="hero"><span class="badge">Open to internsh
 <p class="sub">Final-year computer science student at KLE Technological University. I build embedded-AI, networking and full-stack systems, with two IEEE papers and a habit of turning projects into things that measurably work. Graduating in 2027 and open to internships and collaborations.</p>
 <div class="cta"><a class="btn" href="#work">See my work ↓</a><a class="btn o" href="#resume">Résumé</a></div></div>
 <div class="bands" aria-hidden="true"><div class="tick d"><div>${tk}</div></div></div>
-<section id="about" class="rv"><div class="about"><div class="pw">SM<img src="assets/profile.jpg" alt="Sanika Madihal" onerror="this.remove()"><span class="chip c1">C++</span><span class="chip c2">Edge AI</span><span class="chip c3">5G Core</span><span class="chip c4">PostgreSQL</span></div><div><span class="num">01 — About me</span><h2 class="big">Systems-minded, hands-on and quick to learn — the engineer who benchmarks before declaring it done.</h2><div class="cols"><p><span>I like problems that sit between layers: why an inference pipeline is fast on one chip and slow on another, why a network takes 25 minutes to recover when it could take seconds, why two people can book the same slot. I owned the TI TDA4VM workstream in a six-engineer middleware project with Magna International, and I like to prove an idea with a benchmark before calling it done.</span></p><p><span>I turn research into working systems, from an AI-powered literature review platform to a hierarchical legal-judgment model with 28 ms inference and IEEE conference papers behind it. I am happiest on a team that gives clear ownership, reviews work openly and ships steadily.</span></p></div><p class="loc">● Hubballi, Karnataka</p></div></div>
-<h3 style="margin-top:56px">Experience and education</h3><div class="tl"><div><b>Hardware-Agnostic Middleware, Magna International</b> · 2026 – Present<br>Industry collaboration, Edge AI. Owned the TI TDA4VM workstream.</div><div><b>Bachelor of Engineering in Computer Science</b> · 2027<br>KLE Technological University, Hubballi · CGPA 8.97</div><div><b>Karnataka State Board</b> · 2023<br>Base PU College, Hubballi · 95%</div></div></section>
+<section id="about"><div class="about"><div class="pw">SM<img src="assets/profile.jpg" alt="Sanika Madihal" onerror="this.remove()"><span class="chip c1">C++</span><span class="chip c2">Edge AI</span><span class="chip c3">5G Core</span><span class="chip c4">PostgreSQL</span><span class="chip c5">TIDL</span><span class="chip c6">Full-Stack</span><span class="chip c7">gRPC</span><span class="chip c8">RAG</span><span class="chip c9">Docker</span></div><div class="abt"><span class="num">01 — About me</span><h2 class="big">Systems-minded, hands-on and quick to learn — the engineer who benchmarks before declaring it done.</h2><div class="cols"><p>I like problems that sit between layers: why an inference pipeline is fast on one chip and slow on another, why a network takes 25 minutes to recover when it could take seconds, why two people can book the same slot. I owned the TI TDA4VM workstream in a six-engineer middleware project with Magna International, and I like to prove an idea with a benchmark before calling it done.</p><p>I turn research into working systems, from an AI-powered literature review platform to a hierarchical legal-judgment model with 28 ms inference and IEEE conference papers behind it. I am happiest on a team that gives clear ownership, reviews work openly and ships steadily.</p></div><p class="loc">Hubballi, Karnataka</p></div></div>
+<div class="rv"><h3 style="margin-top:56px">Experience and education</h3><div class="tl"><div><b>Hardware-Agnostic Middleware, Magna International</b> · 2026 – Present<br>Industry collaboration, Edge AI. Owned the TI TDA4VM workstream.</div><div><b>Bachelor of Engineering in Computer Science</b> · 2027<br>KLE Technological University, Hubballi · CGPA 8.97</div><div><b>Karnataka State Board</b> · 2023<br>Base PU College, Hubballi · 95%</div></div></div></section>
 ${sec("work","02 — Work","Things I built, measured and shipped.",`<div class="chips" id="chips">${["All","Project","Industry","Embedded"].map((c,i)=>`<button class="${i?"":"on"}" data-c="${c}">${c=="All"?c:c+"s"}</button>`).join("")}</div><div class="grid" style="grid-template-columns:1fr" id="wg">${W.filter(w=>w.type!="Publication").map(proj).join("")}</div>`)}
 ${sec("toolbox","03 — Toolbox","Ready on day one.",`<div class="grid">${Object.entries(SK).map(([k,v])=>`<div class="card"><span class="lbl">${k}</span><div>${tags(v.split(", "))}</div></div>`).join("")}</div>`)}
 ${sec("process","04 — Process","How a system gets built.",`<div class="grid steps">${[["Understand","Define the constraints and what must be measured."],["Design","Sketch the architecture before writing code."],["Implement","Build in small, testable layers."],["Measure","Benchmark and root-cause what falls short."],["Ship","Deploy it and keep it running."]].map(s=>`<div class="card step"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("")}</div>`)}
@@ -222,6 +237,7 @@ const el=document.querySelector(".tick>div");
 if(el){const half=el.scrollWidth/2;boost*=Math.pow(.05,dt);x-=dir*50*(1+boost)*dt;if(x<=-half)x+=half;if(x>0)x-=half;el.style.transform="translateX("+x+"px)"}
 requestAnimationFrame(f)})(t0)})()}
 function nameIn(){const h=document.querySelector(".hero h1");if(!h||h.dataset.s||matchMedia("(prefers-reduced-motion:reduce)").matches)return;h.dataset.s=1;const t=h.textContent;h.setAttribute("aria-label",t);h.classList.add("rising");h.innerHTML=[...t].map((c,i)=>`<span aria-hidden="true" style="animation-delay:${i*35}ms">${c}</span>`).join("");fit();h.lastElementChild.addEventListener("animationend",()=>h.classList.remove("rising"))}
+function aboutIn(){const s=document.getElementById("about");if(!s||s.dataset.a||!window.gsap||!window.ScrollTrigger||matchMedia("(prefers-reduced-motion:reduce)").matches)return;s.dataset.a=1;gsap.from([s.querySelector(".pw"),s.querySelector(".abt")],{y:120,autoAlpha:0,duration:1.2,ease:"expo.out",stagger:.18,scrollTrigger:{trigger:s,start:"top 80%",once:true}})}
 function fit(){const h=document.querySelector(".hero h1");if(!h)return;h.style.fontSize="100px";const w=h.parentElement.clientWidth;h.style.fontSize=(100*w/h.getBoundingClientRect().width)+"px"}
 addEventListener("resize",fit);
 addEventListener("hashchange",()=>setTimeout(fit,60));
